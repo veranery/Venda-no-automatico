@@ -393,7 +393,8 @@ export default function App() {
           <h2 className="text-3xl md:text-4xl lg:text-5xl text-[#0B0B0B] mb-8 !font-bold">
             Pronto para vender todos os dias?
           </h2>
-          <button className="bg-[#0B0B0B] text-white px-12 py-5 rounded-full hover:scale-105 transition-transform shadow-2xl text-lg !font-bold">
+          <button onClick={() => window.open('https://wa.link/l0xdxf', '_blank')} 
+            className="bg-[#0B0B0B] text-white px-12 py-5 rounded-full hover:scale-105 transition-transform shadow-2xl text-lg !font-bold">
             👉 FALAR NO WHATSAPP
           </button>
           <p className="text-[#0B0B0B]/70 mt-6">
