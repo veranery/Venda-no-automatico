@@ -346,7 +346,7 @@ export default function App() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#F4C430]">✓</span>
-                  <span className="text-white/80">Utilização do Manychat para automação no atendimento (Instagram e Whatsapp)</span>
+                  <span className="text-white/80">Utilização do Manychat para automação no atendimento (Instagram)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#F4C430]">✓</span>
